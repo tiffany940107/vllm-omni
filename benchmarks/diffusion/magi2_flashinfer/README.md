@@ -10,6 +10,22 @@ This branch adds an opt-in mixed activation path to vLLM-Omni's existing MAGI-2 
 
 The `mixed` mode uses 4-bit weights for both paths. The audio and text inputs retain BF16 precision. Shared experts, modality experts, split and merge projections, the attention backend and the sampler keep their vLLM-Omni settings. The mixed path is disabled by default.
 
+## Measured on eight B200 GPUs
+
+This test used the MAGI-2 release image (vLLM-Omni `b2c3ad414`, vLLM 0.35.0, PyTorch 2.14.0+cu132, FlashInfer 0.7.6.post1 with the PR overlay below). It used the same two expert modules as this branch, staged in the older worker tree. The current source tree was tested separately with the MAGI-2 FlashInfer unit tests.
+
+Each profile ran one warmup and two timed requests on the same node. The airport prompt, seed 42, 720p, 16 steps and 25 fps produced 102 frames for a four-second request. Only the routed expert configuration changed. Both profiles used the default attention path with no Cache-DiT or Sol Attention 2.
+
+| Metric | FlashInfer BF16 | Mixed NVFP4 | Speedup |
+| --- | ---: | ---: | ---: |
+| Generation through decode | 31.100 s | 28.041 s | 1.11× |
+| Server inference | 31.792 s | 28.751 s | 1.11× |
+| Rank-local experts | 4.301 s | 1.916 s | 2.24× |
+
+Generation took 31.064 s and 31.137 s with BF16 and 27.929 s and 28.153 s in mixed mode. Pipeline timing includes the benchmark hooks and excludes startup, warmup, MP4 encoding and transport. The timings overlap. The maximum PyTorch allocation on any rank from the first routed layer through decode was 158.22 GiB for BF16 and 110.97 GiB for mixed mode.
+
+All eight ranks recorded 576 fused video calls each per mixed request. Every call used W4A4 on 93,600 generated video rows and W4A16 on the remaining 200 rows. Comparing decoded luma for the first timed clip in each profile gave 19.93 dB PSNR and 0.7407 SSIM relative to BF16. This measures pixel agreement on one prompt. It does not establish perceptual parity or isolate the effect of protecting non-video activations.
+
 ## Serving
 
 Use the release BF16 checkpoint, a compatible vLLM-Omni environment with this checkout, eight B200, B300 or GB300 GPUs (SM100 or SM103), TP1, Ulysses 8, eager execution and the FlashInfer revision below. This experiment targets the two local heads per rank of MAGI-2 Base. It requires a build with `scaled_fp4_grouped_quantize` and the CuTe DSL W4A16 MoE wrapper.
