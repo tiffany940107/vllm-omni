@@ -1,0 +1,1 @@
+{"name": "warmup", "mode": "bf16", "rank": 0, "gpu": "NVIDIA B200", "precision": "bf16", "routed_calls": 576, "fused_calls": 0, "rows": 93800, "protected_rows": 0, "peak_gib": 158.21662425994873, "experts_ms": 8394.757999420166}

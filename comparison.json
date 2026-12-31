@@ -1,0 +1,75 @@
+{
+  "bf16": {
+    "gpu": "NVIDIA B200",
+    "request": {
+      "prompt": "An airport departure board updates above a busy terminal. The letters flip as a boarding announcement echoes through the hall.",
+      "seed": 42,
+      "fps": 25,
+      "seconds": 4,
+      "size": "1280x720",
+      "num_inference_steps": 16
+    },
+    "frames": 102,
+    "rows": 93800,
+    "protected_rows": 0,
+    "max_peak_gib": 158.21662425994873,
+    "warm": [
+      {
+        "pipeline_s": 31.063902518013492,
+        "server_s": 31.75410687108524,
+        "local_expert_s": 4.294233503103256,
+        "peak_gib": 158.21592903137207
+      },
+      {
+        "pipeline_s": 31.136872701114044,
+        "server_s": 31.829591104993597,
+        "local_expert_s": 4.307078147411347,
+        "peak_gib": 158.21662425994873
+      }
+    ],
+    "mean": {
+      "pipeline_s": 31.100387609563768,
+      "server_s": 31.79184898803942,
+      "local_expert_s": 4.3006558252573015
+    }
+  },
+  "mixed": {
+    "gpu": "NVIDIA B200",
+    "request": {
+      "prompt": "An airport departure board updates above a busy terminal. The letters flip as a boarding announcement echoes through the hall.",
+      "seed": 42,
+      "fps": 25,
+      "seconds": 4,
+      "size": "1280x720",
+      "num_inference_steps": 16
+    },
+    "frames": 102,
+    "rows": 93800,
+    "protected_rows": 200,
+    "max_peak_gib": 110.96736431121826,
+    "warm": [
+      {
+        "pipeline_s": 27.929126946022734,
+        "server_s": 28.65192856802605,
+        "local_expert_s": 1.915000720500946,
+        "peak_gib": 110.96736431121826
+      },
+      {
+        "pipeline_s": 28.152882668888196,
+        "server_s": 28.850137344095856,
+        "local_expert_s": 1.9172966232299804,
+        "peak_gib": 110.96736431121826
+      }
+    ],
+    "mean": {
+      "pipeline_s": 28.041004807455465,
+      "server_s": 28.751032956060953,
+      "local_expert_s": 1.9161486718654632
+    }
+  },
+  "speedup_vs_bf16": {
+    "pipeline": 1.1091038934986697,
+    "server": 1.1057637141811782,
+    "local_expert": 2.2444270052753295
+  }
+}

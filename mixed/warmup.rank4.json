@@ -1,0 +1,1 @@
+{"name": "warmup", "mode": "mixed", "rank": 4, "gpu": "NVIDIA B200", "precision": "nvfp4", "routed_calls": 576, "fused_calls": 576, "rows": 93800, "protected_rows": 200, "peak_gib": 98.72297668457031, "experts_ms": 25910.08497285843}

@@ -1,0 +1,377 @@
+[
+  {
+    "name": "warmup",
+    "request": {
+      "prompt": "An airport departure board updates above a busy terminal. The letters flip as a boarding announcement echoes through the hall.",
+      "seed": 42,
+      "fps": 25,
+      "seconds": 4,
+      "size": "1280x720",
+      "num_inference_steps": 16
+    },
+    "frames": 102,
+    "sha256": "b89a7cf393d63ecf8265d589ae06aee4e3c8317204c81193c6db33c1ed37fb0b",
+    "inference_s": 48.31854666699655,
+    "stages": {
+      "magi2_e2e": 47.570108582032844,
+      "queue_wait_ms": 0.6897661369293928,
+      "stage_0_gen_ms": 47853.0896930024
+    },
+    "ranks": [
+      {
+        "name": "warmup",
+        "mode": "bf16",
+        "rank": 0,
+        "gpu": "NVIDIA B200",
+        "precision": "bf16",
+        "routed_calls": 576,
+        "fused_calls": 0,
+        "rows": 93800,
+        "protected_rows": 0,
+        "peak_gib": 158.21662425994873,
+        "experts_ms": 8394.757999420166
+      },
+      {
+        "name": "warmup",
+        "mode": "bf16",
+        "rank": 1,
+        "gpu": "NVIDIA B200",
+        "precision": "bf16",
+        "routed_calls": 576,
+        "fused_calls": 0,
+        "rows": 93800,
+        "protected_rows": 0,
+        "peak_gib": 158.2160882949829,
+        "experts_ms": 8276.354193210602
+      },
+      {
+        "name": "warmup",
+        "mode": "bf16",
+        "rank": 2,
+        "gpu": "NVIDIA B200",
+        "precision": "bf16",
+        "routed_calls": 576,
+        "fused_calls": 0,
+        "rows": 93800,
+        "protected_rows": 0,
+        "peak_gib": 155.33197021484375,
+        "experts_ms": 8495.614490509033
+      },
+      {
+        "name": "warmup",
+        "mode": "bf16",
+        "rank": 3,
+        "gpu": "NVIDIA B200",
+        "precision": "bf16",
+        "routed_calls": 576,
+        "fused_calls": 0,
+        "rows": 93800,
+        "protected_rows": 0,
+        "peak_gib": 156.56867504119873,
+        "experts_ms": 8365.983572483063
+      },
+      {
+        "name": "warmup",
+        "mode": "bf16",
+        "rank": 4,
+        "gpu": "NVIDIA B200",
+        "precision": "bf16",
+        "routed_calls": 576,
+        "fused_calls": 0,
+        "rows": 93800,
+        "protected_rows": 0,
+        "peak_gib": 151.54147672653198,
+        "experts_ms": 8544.97887134552
+      },
+      {
+        "name": "warmup",
+        "mode": "bf16",
+        "rank": 5,
+        "gpu": "NVIDIA B200",
+        "precision": "bf16",
+        "routed_calls": 576,
+        "fused_calls": 0,
+        "rows": 93800,
+        "protected_rows": 0,
+        "peak_gib": 151.54147672653198,
+        "experts_ms": 8390.905756950378
+      },
+      {
+        "name": "warmup",
+        "mode": "bf16",
+        "rank": 6,
+        "gpu": "NVIDIA B200",
+        "precision": "bf16",
+        "routed_calls": 576,
+        "fused_calls": 0,
+        "rows": 93800,
+        "protected_rows": 0,
+        "peak_gib": 151.54147672653198,
+        "experts_ms": 8507.616703510284
+      },
+      {
+        "name": "warmup",
+        "mode": "bf16",
+        "rank": 7,
+        "gpu": "NVIDIA B200",
+        "precision": "bf16",
+        "routed_calls": 576,
+        "fused_calls": 0,
+        "rows": 93800,
+        "protected_rows": 0,
+        "peak_gib": 151.54140520095825,
+        "experts_ms": 8544.211557865143
+      }
+    ]
+  },
+  {
+    "name": "warm1",
+    "request": {
+      "prompt": "An airport departure board updates above a busy terminal. The letters flip as a boarding announcement echoes through the hall.",
+      "seed": 42,
+      "fps": 25,
+      "seconds": 4,
+      "size": "1280x720",
+      "num_inference_steps": 16
+    },
+    "frames": 102,
+    "sha256": "b89a7cf393d63ecf8265d589ae06aee4e3c8317204c81193c6db33c1ed37fb0b",
+    "inference_s": 31.75410687108524,
+    "stages": {
+      "magi2_e2e": 31.063902518013492,
+      "queue_wait_ms": 0.5517860408872366,
+      "stage_0_gen_ms": 31335.658775875345
+    },
+    "ranks": [
+      {
+        "name": "warm1",
+        "mode": "bf16",
+        "rank": 0,
+        "gpu": "NVIDIA B200",
+        "precision": "bf16",
+        "routed_calls": 576,
+        "fused_calls": 0,
+        "rows": 93800,
+        "protected_rows": 0,
+        "peak_gib": 158.21592903137207,
+        "experts_ms": 4309.487776756287
+      },
+      {
+        "name": "warm1",
+        "mode": "bf16",
+        "rank": 1,
+        "gpu": "NVIDIA B200",
+        "precision": "bf16",
+        "routed_calls": 576,
+        "fused_calls": 0,
+        "rows": 93800,
+        "protected_rows": 0,
+        "peak_gib": 158.21592903137207,
+        "experts_ms": 4288.307457447052
+      },
+      {
+        "name": "warm1",
+        "mode": "bf16",
+        "rank": 2,
+        "gpu": "NVIDIA B200",
+        "precision": "bf16",
+        "routed_calls": 576,
+        "fused_calls": 0,
+        "rows": 93800,
+        "protected_rows": 0,
+        "peak_gib": 155.33295726776123,
+        "experts_ms": 4223.328003883362
+      },
+      {
+        "name": "warm1",
+        "mode": "bf16",
+        "rank": 3,
+        "gpu": "NVIDIA B200",
+        "precision": "bf16",
+        "routed_calls": 576,
+        "fused_calls": 0,
+        "rows": 93800,
+        "protected_rows": 0,
+        "peak_gib": 156.56735610961914,
+        "experts_ms": 4338.394787788391
+      },
+      {
+        "name": "warm1",
+        "mode": "bf16",
+        "rank": 4,
+        "gpu": "NVIDIA B200",
+        "precision": "bf16",
+        "routed_calls": 576,
+        "fused_calls": 0,
+        "rows": 93800,
+        "protected_rows": 0,
+        "peak_gib": 151.54193592071533,
+        "experts_ms": 4350.931768894196
+      },
+      {
+        "name": "warm1",
+        "mode": "bf16",
+        "rank": 5,
+        "gpu": "NVIDIA B200",
+        "precision": "bf16",
+        "routed_calls": 576,
+        "fused_calls": 0,
+        "rows": 93800,
+        "protected_rows": 0,
+        "peak_gib": 151.54147672653198,
+        "experts_ms": 4260.795964241028
+      },
+      {
+        "name": "warm1",
+        "mode": "bf16",
+        "rank": 6,
+        "gpu": "NVIDIA B200",
+        "precision": "bf16",
+        "routed_calls": 576,
+        "fused_calls": 0,
+        "rows": 93800,
+        "protected_rows": 0,
+        "peak_gib": 151.54147672653198,
+        "experts_ms": 4232.236029148102
+      },
+      {
+        "name": "warm1",
+        "mode": "bf16",
+        "rank": 7,
+        "gpu": "NVIDIA B200",
+        "precision": "bf16",
+        "routed_calls": 576,
+        "fused_calls": 0,
+        "rows": 93800,
+        "protected_rows": 0,
+        "peak_gib": 151.54140520095825,
+        "experts_ms": 4300.15954875946
+      }
+    ]
+  },
+  {
+    "name": "warm2",
+    "request": {
+      "prompt": "An airport departure board updates above a busy terminal. The letters flip as a boarding announcement echoes through the hall.",
+      "seed": 42,
+      "fps": 25,
+      "seconds": 4,
+      "size": "1280x720",
+      "num_inference_steps": 16
+    },
+    "frames": 102,
+    "sha256": "b89a7cf393d63ecf8265d589ae06aee4e3c8317204c81193c6db33c1ed37fb0b",
+    "inference_s": 31.829591104993597,
+    "stages": {
+      "magi2_e2e": 31.136872701114044,
+      "queue_wait_ms": 0.4333618562668562,
+      "stage_0_gen_ms": 31406.323210103437
+    },
+    "ranks": [
+      {
+        "name": "warm2",
+        "mode": "bf16",
+        "rank": 0,
+        "gpu": "NVIDIA B200",
+        "precision": "bf16",
+        "routed_calls": 576,
+        "fused_calls": 0,
+        "rows": 93800,
+        "protected_rows": 0,
+        "peak_gib": 158.21662425994873,
+        "experts_ms": 4314.0304708480835
+      },
+      {
+        "name": "warm2",
+        "mode": "bf16",
+        "rank": 1,
+        "gpu": "NVIDIA B200",
+        "precision": "bf16",
+        "routed_calls": 576,
+        "fused_calls": 0,
+        "rows": 93800,
+        "protected_rows": 0,
+        "peak_gib": 158.21592903137207,
+        "experts_ms": 4300.125823974609
+      },
+      {
+        "name": "warm2",
+        "mode": "bf16",
+        "rank": 2,
+        "gpu": "NVIDIA B200",
+        "precision": "bf16",
+        "routed_calls": 576,
+        "fused_calls": 0,
+        "rows": 93800,
+        "protected_rows": 0,
+        "peak_gib": 155.33163833618164,
+        "experts_ms": 4232.015526771545
+      },
+      {
+        "name": "warm2",
+        "mode": "bf16",
+        "rank": 3,
+        "gpu": "NVIDIA B200",
+        "precision": "bf16",
+        "routed_calls": 576,
+        "fused_calls": 0,
+        "rows": 93800,
+        "protected_rows": 0,
+        "peak_gib": 156.56735610961914,
+        "experts_ms": 4361.115708351135
+      },
+      {
+        "name": "warm2",
+        "mode": "bf16",
+        "rank": 4,
+        "gpu": "NVIDIA B200",
+        "precision": "bf16",
+        "routed_calls": 576,
+        "fused_calls": 0,
+        "rows": 93800,
+        "protected_rows": 0,
+        "peak_gib": 151.54140520095825,
+        "experts_ms": 4360.760128974915
+      },
+      {
+        "name": "warm2",
+        "mode": "bf16",
+        "rank": 5,
+        "gpu": "NVIDIA B200",
+        "precision": "bf16",
+        "routed_calls": 576,
+        "fused_calls": 0,
+        "rows": 93800,
+        "protected_rows": 0,
+        "peak_gib": 151.54147672653198,
+        "experts_ms": 4265.5501499176025
+      },
+      {
+        "name": "warm2",
+        "mode": "bf16",
+        "rank": 6,
+        "gpu": "NVIDIA B200",
+        "precision": "bf16",
+        "routed_calls": 576,
+        "fused_calls": 0,
+        "rows": 93800,
+        "protected_rows": 0,
+        "peak_gib": 151.54147672653198,
+        "experts_ms": 4228.552124500275
+      },
+      {
+        "name": "warm2",
+        "mode": "bf16",
+        "rank": 7,
+        "gpu": "NVIDIA B200",
+        "precision": "bf16",
+        "routed_calls": 576,
+        "fused_calls": 0,
+        "rows": 93800,
+        "protected_rows": 0,
+        "peak_gib": 151.54140520095825,
+        "experts_ms": 4329.402725219727
+      }
+    ]
+  }
+]

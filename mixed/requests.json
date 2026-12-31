@@ -1,0 +1,377 @@
+[
+  {
+    "name": "warmup",
+    "request": {
+      "prompt": "An airport departure board updates above a busy terminal. The letters flip as a boarding announcement echoes through the hall.",
+      "seed": 42,
+      "fps": 25,
+      "seconds": 4,
+      "size": "1280x720",
+      "num_inference_steps": 16
+    },
+    "frames": 102,
+    "sha256": "2c3d66d1b9f8415d5bdf88f4efd72150fc8d12e45c291aad77a874d63fdae855",
+    "inference_s": 64.36235356214456,
+    "stages": {
+      "magi2_e2e": 63.537902084877715,
+      "queue_wait_ms": 0.7421039044857025,
+      "stage_0_gen_ms": 63889.48234193958
+    },
+    "ranks": [
+      {
+        "name": "warmup",
+        "mode": "mixed",
+        "rank": 0,
+        "gpu": "NVIDIA B200",
+        "precision": "nvfp4",
+        "routed_calls": 576,
+        "fused_calls": 576,
+        "rows": 93800,
+        "protected_rows": 200,
+        "peak_gib": 110.96736431121826,
+        "experts_ms": 25856.277135849
+      },
+      {
+        "name": "warmup",
+        "mode": "mixed",
+        "rank": 1,
+        "gpu": "NVIDIA B200",
+        "precision": "nvfp4",
+        "routed_calls": 576,
+        "fused_calls": 576,
+        "rows": 93800,
+        "protected_rows": 200,
+        "peak_gib": 110.96736431121826,
+        "experts_ms": 25884.84139275551
+      },
+      {
+        "name": "warmup",
+        "mode": "mixed",
+        "rank": 2,
+        "gpu": "NVIDIA B200",
+        "precision": "nvfp4",
+        "routed_calls": 576,
+        "fused_calls": 576,
+        "rows": 93800,
+        "protected_rows": 200,
+        "peak_gib": 108.08369731903076,
+        "experts_ms": 25874.13845038414
+      },
+      {
+        "name": "warmup",
+        "mode": "mixed",
+        "rank": 3,
+        "gpu": "NVIDIA B200",
+        "precision": "nvfp4",
+        "routed_calls": 576,
+        "fused_calls": 576,
+        "rows": 93800,
+        "protected_rows": 200,
+        "peak_gib": 109.31941509246826,
+        "experts_ms": 25823.543390750885
+      },
+      {
+        "name": "warmup",
+        "mode": "mixed",
+        "rank": 4,
+        "gpu": "NVIDIA B200",
+        "precision": "nvfp4",
+        "routed_calls": 576,
+        "fused_calls": 576,
+        "rows": 93800,
+        "protected_rows": 200,
+        "peak_gib": 98.72297668457031,
+        "experts_ms": 25910.08497285843
+      },
+      {
+        "name": "warmup",
+        "mode": "mixed",
+        "rank": 5,
+        "gpu": "NVIDIA B200",
+        "precision": "nvfp4",
+        "routed_calls": 576,
+        "fused_calls": 576,
+        "rows": 93800,
+        "protected_rows": 200,
+        "peak_gib": 98.72297668457031,
+        "experts_ms": 26090.35379219055
+      },
+      {
+        "name": "warmup",
+        "mode": "mixed",
+        "rank": 6,
+        "gpu": "NVIDIA B200",
+        "precision": "nvfp4",
+        "routed_calls": 576,
+        "fused_calls": 576,
+        "rows": 93800,
+        "protected_rows": 200,
+        "peak_gib": 98.72297668457031,
+        "experts_ms": 25984.5300822258
+      },
+      {
+        "name": "warmup",
+        "mode": "mixed",
+        "rank": 7,
+        "gpu": "NVIDIA B200",
+        "precision": "nvfp4",
+        "routed_calls": 576,
+        "fused_calls": 576,
+        "rows": 93800,
+        "protected_rows": 200,
+        "peak_gib": 98.72373962402344,
+        "experts_ms": 25939.92612504959
+      }
+    ]
+  },
+  {
+    "name": "warm1",
+    "request": {
+      "prompt": "An airport departure board updates above a busy terminal. The letters flip as a boarding announcement echoes through the hall.",
+      "seed": 42,
+      "fps": 25,
+      "seconds": 4,
+      "size": "1280x720",
+      "num_inference_steps": 16
+    },
+    "frames": 102,
+    "sha256": "2c3d66d1b9f8415d5bdf88f4efd72150fc8d12e45c291aad77a874d63fdae855",
+    "inference_s": 28.65192856802605,
+    "stages": {
+      "magi2_e2e": 27.929126946022734,
+      "queue_wait_ms": 0.6236541084945202,
+      "stage_0_gen_ms": 28197.02645507641
+    },
+    "ranks": [
+      {
+        "name": "warm1",
+        "mode": "mixed",
+        "rank": 0,
+        "gpu": "NVIDIA B200",
+        "precision": "nvfp4",
+        "routed_calls": 576,
+        "fused_calls": 576,
+        "rows": 93800,
+        "protected_rows": 200,
+        "peak_gib": 110.96736431121826,
+        "experts_ms": 1937.0424642562866
+      },
+      {
+        "name": "warm1",
+        "mode": "mixed",
+        "rank": 1,
+        "gpu": "NVIDIA B200",
+        "precision": "nvfp4",
+        "routed_calls": 576,
+        "fused_calls": 576,
+        "rows": 93800,
+        "protected_rows": 200,
+        "peak_gib": 110.96736431121826,
+        "experts_ms": 1920.4592971801758
+      },
+      {
+        "name": "warm1",
+        "mode": "mixed",
+        "rank": 2,
+        "gpu": "NVIDIA B200",
+        "precision": "nvfp4",
+        "routed_calls": 576,
+        "fused_calls": 576,
+        "rows": 93800,
+        "protected_rows": 200,
+        "peak_gib": 108.08369731903076,
+        "experts_ms": 1891.3538246154785
+      },
+      {
+        "name": "warm1",
+        "mode": "mixed",
+        "rank": 3,
+        "gpu": "NVIDIA B200",
+        "precision": "nvfp4",
+        "routed_calls": 576,
+        "fused_calls": 576,
+        "rows": 93800,
+        "protected_rows": 200,
+        "peak_gib": 109.31941509246826,
+        "experts_ms": 1909.5421438217163
+      },
+      {
+        "name": "warm1",
+        "mode": "mixed",
+        "rank": 4,
+        "gpu": "NVIDIA B200",
+        "precision": "nvfp4",
+        "routed_calls": 576,
+        "fused_calls": 576,
+        "rows": 93800,
+        "protected_rows": 200,
+        "peak_gib": 98.72297668457031,
+        "experts_ms": 1949.828929901123
+      },
+      {
+        "name": "warm1",
+        "mode": "mixed",
+        "rank": 5,
+        "gpu": "NVIDIA B200",
+        "precision": "nvfp4",
+        "routed_calls": 576,
+        "fused_calls": 576,
+        "rows": 93800,
+        "protected_rows": 200,
+        "peak_gib": 98.72297668457031,
+        "experts_ms": 1904.0805122852325
+      },
+      {
+        "name": "warm1",
+        "mode": "mixed",
+        "rank": 6,
+        "gpu": "NVIDIA B200",
+        "precision": "nvfp4",
+        "routed_calls": 576,
+        "fused_calls": 576,
+        "rows": 93800,
+        "protected_rows": 200,
+        "peak_gib": 98.72297668457031,
+        "experts_ms": 1894.0703706741333
+      },
+      {
+        "name": "warm1",
+        "mode": "mixed",
+        "rank": 7,
+        "gpu": "NVIDIA B200",
+        "precision": "nvfp4",
+        "routed_calls": 576,
+        "fused_calls": 576,
+        "rows": 93800,
+        "protected_rows": 200,
+        "peak_gib": 98.72373962402344,
+        "experts_ms": 1929.7991676330566
+      }
+    ]
+  },
+  {
+    "name": "warm2",
+    "request": {
+      "prompt": "An airport departure board updates above a busy terminal. The letters flip as a boarding announcement echoes through the hall.",
+      "seed": 42,
+      "fps": 25,
+      "seconds": 4,
+      "size": "1280x720",
+      "num_inference_steps": 16
+    },
+    "frames": 102,
+    "sha256": "2c3d66d1b9f8415d5bdf88f4efd72150fc8d12e45c291aad77a874d63fdae855",
+    "inference_s": 28.850137344095856,
+    "stages": {
+      "magi2_e2e": 28.152882668888196,
+      "queue_wait_ms": 0.8525899611413479,
+      "stage_0_gen_ms": 28420.54394609295
+    },
+    "ranks": [
+      {
+        "name": "warm2",
+        "mode": "mixed",
+        "rank": 0,
+        "gpu": "NVIDIA B200",
+        "precision": "nvfp4",
+        "routed_calls": 576,
+        "fused_calls": 576,
+        "rows": 93800,
+        "protected_rows": 200,
+        "peak_gib": 110.96736431121826,
+        "experts_ms": 1943.120092868805
+      },
+      {
+        "name": "warm2",
+        "mode": "mixed",
+        "rank": 1,
+        "gpu": "NVIDIA B200",
+        "precision": "nvfp4",
+        "routed_calls": 576,
+        "fused_calls": 576,
+        "rows": 93800,
+        "protected_rows": 200,
+        "peak_gib": 110.96736431121826,
+        "experts_ms": 1919.8287045955658
+      },
+      {
+        "name": "warm2",
+        "mode": "mixed",
+        "rank": 2,
+        "gpu": "NVIDIA B200",
+        "precision": "nvfp4",
+        "routed_calls": 576,
+        "fused_calls": 576,
+        "rows": 93800,
+        "protected_rows": 200,
+        "peak_gib": 108.08369731903076,
+        "experts_ms": 1895.4350745677948
+      },
+      {
+        "name": "warm2",
+        "mode": "mixed",
+        "rank": 3,
+        "gpu": "NVIDIA B200",
+        "precision": "nvfp4",
+        "routed_calls": 576,
+        "fused_calls": 576,
+        "rows": 93800,
+        "protected_rows": 200,
+        "peak_gib": 109.31941509246826,
+        "experts_ms": 1914.7645418643951
+      },
+      {
+        "name": "warm2",
+        "mode": "mixed",
+        "rank": 4,
+        "gpu": "NVIDIA B200",
+        "precision": "nvfp4",
+        "routed_calls": 576,
+        "fused_calls": 576,
+        "rows": 93800,
+        "protected_rows": 200,
+        "peak_gib": 98.72297668457031,
+        "experts_ms": 1953.4085767269135
+      },
+      {
+        "name": "warm2",
+        "mode": "mixed",
+        "rank": 5,
+        "gpu": "NVIDIA B200",
+        "precision": "nvfp4",
+        "routed_calls": 576,
+        "fused_calls": 576,
+        "rows": 93800,
+        "protected_rows": 200,
+        "peak_gib": 98.72297668457031,
+        "experts_ms": 1903.747936964035
+      },
+      {
+        "name": "warm2",
+        "mode": "mixed",
+        "rank": 6,
+        "gpu": "NVIDIA B200",
+        "precision": "nvfp4",
+        "routed_calls": 576,
+        "fused_calls": 576,
+        "rows": 93800,
+        "protected_rows": 200,
+        "peak_gib": 98.72297668457031,
+        "experts_ms": 1895.9788484573364
+      },
+      {
+        "name": "warm2",
+        "mode": "mixed",
+        "rank": 7,
+        "gpu": "NVIDIA B200",
+        "precision": "nvfp4",
+        "routed_calls": 576,
+        "fused_calls": 576,
+        "rows": 93800,
+        "protected_rows": 200,
+        "peak_gib": 98.72373962402344,
+        "experts_ms": 1937.1039025783539
+      }
+    ]
+  }
+]
